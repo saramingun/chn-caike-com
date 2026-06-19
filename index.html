@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>彩客 · 资料索引与信息整理</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #fafaf9;
+            font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+            color: #1e1e1e;
+            line-height: 1.7;
+            letter-spacing: 0.02em;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .wrapper {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* 首页横幅（Hero） */
+        .hero {
+            padding: 80px 0 40px;
+            border-bottom: 1px solid #eaeaea;
+            margin-bottom: 48px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            font-weight: 500;
+            letter-spacing: 0.06em;
+            color: #1a1a1a;
+            margin-bottom: 16px;
+        }
+
+        .hero .sub {
+            font-size: 1.05rem;
+            color: #6b6b6b;
+            font-weight: 300;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .hero .meta-line {
+            margin-top: 24px;
+            font-size: 0.85rem;
+            color: #9a9a9a;
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+
+        /* 背景说明（简明卡片） */
+        .background-note {
+            background-color: #f2f0ed;
+            padding: 28px 32px;
+            border-radius: 20px;
+            margin-bottom: 48px;
+            font-size: 0.98rem;
+            color: #2e2e2e;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+        }
+
+        .background-note strong {
+            font-weight: 500;
+            color: #1a1a1a;
+        }
+
+        /* 三段式自然介绍 */
+        .section-card {
+            margin-bottom: 52px;
+        }
+
+        .section-card h2 {
+            font-size: 1.4rem;
+            font-weight: 500;
+            letter-spacing: 0.03em;
+            margin-bottom: 16px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #ddd;
+            color: #1e1e1e;
+        }
+
+        .section-card p {
+            margin-bottom: 18px;
+            font-size: 1rem;
+            color: #2e2e2e;
+        }
+
+        .section-card p:last-child {
+            margin-bottom: 0;
+        }
+
+        .inset-quote {
+            background: #f5f4f2;
+            padding: 20px 24px;
+            border-left: 3px solid #c0b7a9;
+            border-radius: 0 12px 12px 0;
+            margin: 24px 0 16px;
+            font-size: 0.95rem;
+            color: #3a3a3a;
+        }
+
+        /* 特点列表（极简风格） */
+        .feature-list {
+            list-style: none;
+            padding: 0;
+            margin: 20px 0 28px;
+        }
+
+        .feature-list li {
+            padding: 10px 0 10px 28px;
+            position: relative;
+            border-bottom: 1px dashed #e5e5e5;
+            font-size: 0.98rem;
+            color: #2a2a2a;
+        }
+
+        .feature-list li::before {
+            content: "—";
+            position: absolute;
+            left: 4px;
+            color: #a99e90;
+            font-weight: 300;
+        }
+
+        /* 页尾访问提示 */
+        .footer-visit {
+            margin-top: 56px;
+            padding: 40px 0 56px;
+            border-top: 1px solid #eaeaea;
+            text-align: center;
+        }
+
+        .footer-visit p {
+            font-size: 1rem;
+            color: #4a4a4a;
+            margin-bottom: 12px;
+        }
+
+        .footer-visit a {
+            color: #1e1e1e;
+            text-decoration: none;
+            border-bottom: 1px solid #b0a89c;
+            padding-bottom: 2px;
+            font-weight: 400;
+            transition: border-color 0.2s;
+        }
+
+        .footer-visit a:hover {
+            border-bottom-color: #1e1e1e;
+        }
+
+        .footer-note {
+            margin-top: 20px;
+            font-size: 0.8rem;
+            color: #999;
+            letter-spacing: 0.02em;
+        }
+
+        /* 响应式细节 */
+        @media (max-width: 600px) {
+            .wrapper {
+                padding: 0 18px;
+            }
+
+            .hero {
+                padding: 48px 0 28px;
+                margin-bottom: 32px;
+            }
+
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero .sub {
+                font-size: 0.95rem;
+            }
+
+            .background-note {
+                padding: 22px 20px;
+                font-size: 0.92rem;
+            }
+
+            .section-card h2 {
+                font-size: 1.2rem;
+            }
+
+            .section-card p {
+                font-size: 0.95rem;
+            }
+
+            .inset-quote {
+                padding: 16px 18px;
+                font-size: 0.9rem;
+            }
+
+            .feature-list li {
+                font-size: 0.92rem;
+                padding-left: 22px;
+            }
+
+            .footer-visit {
+                padding: 32px 0 40px;
+            }
+        }
+
+        @media (max-width: 400px) {
+            .hero h1 {
+                font-size: 1.9rem;
+            }
+
+            .background-note {
+                border-radius: 14px;
+                padding: 18px 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <!-- hero -->
+        <header class="hero">
+            <h1>彩客</h1>
+            <p class="sub">资料整理 · 信息索引 · 日常参照</p>
+            <div class="meta-line">
+                <span>专题记录</span>
+                <span>·</span>
+                <span>生活化索引</span>
+                <span>·</span>
+                <span>极简结构</span>
+            </div>
+        </header>
+
+        <!-- 背景说明卡片 -->
+        <div class="background-note">
+            <strong>关于这个资料库</strong> —— 它更像一个随手可翻的笔记本，把散落在各处的信息片段收拢到一起。没有冗余的装饰，只有经过筛选的内容落脚点。从兴趣出发，保持适度节奏，是这里一直延续的习惯。
+        </div>
+
+        <!-- 三段自然介绍 -->
+        <section class="section-card">
+            <h2>从零散到有序</h2>
+            <p>平时看到有意思的资讯、值得保留的细节、偶尔发现的冷门线索，如果不及时整理，很快就会被遗忘。这个页面就是那个“集中放置”的地方——把原本零散的碎片，一条一条归拢到熟悉的结构里。不需要复杂的分类，只要打开就能找到最近关心的东西。</p>
+            <p>每个条目背后都对应着一个具体的来源或场景。可能是随手记下的笔记，也可能是反复对比后留下的结论。比起追求全面，更在意每个记录是否真的有用、是否经得起重新翻阅。</p>
+        </section>
+
+        <section class="section-card">
+            <h2>日常索引的节奏</h2>
+            <div class="inset-quote">
+                有些信息不需要每天看，但知道它在哪里，心里就踏实。这个索引恰好提供了那种“随时可查”的安定感。
+            </div>
+            <p>在实际使用中，索引的价值往往体现在对比和回溯上。比如把不同时期的记录放在一起，会发现原本模糊的脉络变得清晰。这种整理方式不追求效率最大化，而是留出自然的空隙，让信息自己浮现出关联。</p>
+            <p>以下是一些常被收录的内容类型：</p>
+            <ul class="feature-list">
+                <li>工具与资源的使用备忘</li>
+                <li>生活场景中的实用参考</li>
+                <li>兴趣领域的细节梳理</li>
+                <li>阶段性总结与观察笔记</li>
+            </ul>
+            <p>每一项都经过手动筛选，不追求数量，更看重是否匹配日常的使用习惯。偶尔翻看，总能发现一些之前忽略的侧面。</p>
+        </section>
+
+        <section class="section-card">
+            <h2>翻看与延续</h2>
+            <p>这个资料页本身也一直在变化。随着新的发现加入、旧的条目被更新，整体结构会慢慢调整。但核心始终不变：让信息回归到可翻阅、可理解的状态，而不是堆积在角落里。</p>
+            <p>如果你也习惯把值得留意的内容集中存放，或者想找一个可以安静整理的地方，那么这里可能刚好合适。不用刻意记住什么，只要知道它在那里就足够了。</p>
+        </section>
+
+        <!-- 页尾访问提示 -->
+        <footer class="footer-visit">
+            <p>了解更多索引内容，可前往 <a href="https://chn-caike.com">彩客</a> 继续翻阅。</p>
+            <p style="margin-top:8px; font-size:0.92rem; color:#5a5a5a;">保持简单，保持可读。</p>
+            <div class="footer-note">
+                记录与整理 · 非商业性质 · 仅供个人参考
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://saramingun.github.io/chn-caike-com/sitemap.xml
